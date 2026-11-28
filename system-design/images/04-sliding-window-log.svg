@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="800" height="320" fill="#ffffff"/>
+
+  <!-- 머리말·범례 -->
+  <text x="60" y="34" font-size="14" font-weight="bold" fill="#333">한도: 1분에 3개 · 요청마다 타임스탬프 저장</text>
+  <circle cx="618" cy="29" r="6" fill="#43A047"/>
+  <text x="630" y="34" font-size="12" fill="#333">통과</text>
+  <circle cx="678" cy="29" r="6" fill="#E53935"/>
+  <text x="690" y="34" font-size="12" fill="#333">거절</text>
+
+  <!-- D가 올 때 보는 범위 -->
+  <rect x="88.3" y="56" width="340" height="104" fill="#FFF3E0" stroke="#FB8C00" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="258.3" y="80" text-anchor="middle" font-size="13" font-weight="bold" fill="#E65100">D가 올 때 보는 범위: 최근 1분 (0:05~1:05)</text>
+  <text x="258.3" y="104" text-anchor="middle" font-size="12" fill="#E65100">고정 구간이 아니라 요청 시각을 따라 움직인다</text>
+
+  <!-- 시간축 -->
+  <line x1="60" y1="160" x2="740" y2="160" stroke="#333" stroke-width="2"/>
+  <line x1="60" y1="153" x2="60" y2="167" stroke="#333" stroke-width="2"/>
+  <line x1="400" y1="153" x2="400" y2="167" stroke="#333" stroke-width="2"/>
+  <line x1="740" y1="153" x2="740" y2="167" stroke="#333" stroke-width="2"/>
+  <text x="60" y="198" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">0:00</text>
+  <text x="400" y="198" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">1:00</text>
+  <text x="740" y="198" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">2:00</text>
+
+  <!-- 요청 A~F -->
+  <g font-size="13" font-weight="bold" text-anchor="middle" fill="#333">
+    <text x="230" y="146">A</text><text x="315" y="146">B</text><text x="343.3" y="146">C</text>
+    <text x="428.3" y="146">D</text><text x="456.7" y="146">E</text><text x="513.3" y="146">F</text>
+  </g>
+  <g fill="#43A047" stroke="#ffffff" stroke-width="1.5">
+    <circle cx="230" cy="160" r="7"/><circle cx="315" cy="160" r="7"/><circle cx="343.3" cy="160" r="7"/>
+  </g>
+  <g fill="#E53935" stroke="#ffffff" stroke-width="1.5">
+    <circle cx="428.3" cy="160" r="7"/><circle cx="456.7" cy="160" r="7"/><circle cx="513.3" cy="160" r="7"/>
+  </g>
+  <g font-size="11" text-anchor="middle" fill="#666">
+    <text x="230" y="181">0:30</text><text x="315" y="181">0:45</text><text x="343.3" y="181">0:50</text>
+    <text x="428.3" y="181">1:05</text><text x="456.7" y="181">1:10</text><text x="513.3" y="181">1:20</text>
+  </g>
+
+  <!-- 로그 -->
+  <rect x="60" y="216" width="680" height="58" rx="8" fill="#FAFAFA" stroke="#BDBDBD" stroke-width="1.5"/>
+  <text x="76" y="240" font-size="13" font-weight="bold" fill="#333">D를 넣은 뒤 로그: [0:30, 0:45, 0:50, 1:05] → 4개 &gt; 한도 3 → D 거절</text>
+  <text x="76" y="262" font-size="12" fill="#555">거절된 D도 로그에 남는다. E·F도 같은 이유로 거절되고, 로그는 6개까지 늘어난다.</text>
+
+  <text x="400" y="304" text-anchor="middle" font-size="13" fill="#333">어느 1분을 잘라 봐도 통과한 요청은 3개 이하 → 정확하지만, 요청마다 타임스탬프를 저장한다</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker>
+  </defs>
+  <rect width="800" height="320" fill="#ffffff"/>
+
+  <!-- 새 요청 -->
+  <rect x="24" y="24" width="130" height="42" rx="8" fill="#F5F5F5" stroke="#757575" stroke-width="1.5"/>
+  <text x="89" y="50" text-anchor="middle" font-size="14" fill="#333">새 요청 도착</text>
+  <path d="M154 45 H280 V76" fill="none" stroke="#555" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <text x="166" y="36" font-size="12" fill="#555">빈자리가 있으면 맨 뒤에 줄 선다</text>
+
+  <!-- 버킷(큐) -->
+  <path d="M210 80 L210 232 L350 232 L350 80" fill="#E3F2FD" stroke="#333" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="222" y="186" width="116" height="38" rx="6" fill="#ffffff" stroke="#1565C0" stroke-width="1.5"/>
+  <text x="280" y="210" text-anchor="middle" font-size="13" fill="#0D47A1">요청 1 (먼저 옴)</text>
+  <rect x="222" y="142" width="116" height="38" rx="6" fill="#ffffff" stroke="#1565C0" stroke-width="1.5"/>
+  <text x="280" y="166" text-anchor="middle" font-size="13" fill="#0D47A1">요청 2</text>
+  <rect x="222" y="98" width="116" height="38" rx="6" fill="#ffffff" stroke="#1565C0" stroke-width="1.5"/>
+  <text x="280" y="122" text-anchor="middle" font-size="13" fill="#0D47A1">요청 3</text>
+  <text x="280" y="256" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">큐 크기 3</text>
+  <text x="280" y="276" text-anchor="middle" font-size="12" fill="#666">버킷 = 먼저 온 순서대로 나가는 대기열(FIFO)</text>
+
+  <!-- 가득 차면 버림 -->
+  <line x1="356" y1="88" x2="468" y2="88" stroke="#C62828" stroke-width="2" marker-end="url(#arrow-red)"/>
+  <rect x="472" y="62" width="300" height="52" rx="8" fill="#FFEBEE" stroke="#C62828" stroke-width="1.5"/>
+  <text x="488" y="84" font-size="14" font-weight="bold" fill="#B71C1C">큐가 가득 차 있으면 버림</text>
+  <text x="488" y="104" font-size="12" fill="#C62828">새로 온 요청이 거절된다</text>
+
+  <!-- 일정한 속도로 꺼냄 -->
+  <rect x="350" y="200" width="22" height="18" fill="#90CAF9" stroke="#333" stroke-width="1.5"/>
+  <line x1="372" y1="209" x2="468" y2="209" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <text x="420" y="198" text-anchor="middle" font-size="13" font-weight="bold" fill="#2E7D32">1초에 1개씩</text>
+  <text x="420" y="228" text-anchor="middle" font-size="12" fill="#666">일정한 속도</text>
+  <rect x="472" y="183" width="160" height="52" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.5"/>
+  <text x="552" y="205" text-anchor="middle" font-size="14" font-weight="bold" fill="#1B5E20">서버에서 처리</text>
+  <text x="552" y="225" text-anchor="middle" font-size="12" fill="#2E7D32">먼저 온 순서대로</text>
+
+  <text x="400" y="306" text-anchor="middle" font-size="13" fill="#333">한꺼번에 몰려와도 서버에는 1초에 1개씩만 간다 → 대신 줄 선 요청은 그만큼 늦게 처리된다</text>
+</svg>

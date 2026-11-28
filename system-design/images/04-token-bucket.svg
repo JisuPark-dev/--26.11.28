@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" width="800" height="320" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+    <marker id="arrow-yellow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F9A825"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker>
+  </defs>
+  <rect width="800" height="320" fill="#ffffff"/>
+
+  <!-- 토큰 공급 -->
+  <rect x="195" y="16" width="180" height="38" rx="8" fill="#FFF8E1" stroke="#F9A825" stroke-width="1.5"/>
+  <text x="285" y="40" text-anchor="middle" font-size="14" fill="#5D4037">1초에 토큰 1개 보충</text>
+  <line x1="285" y1="54" x2="285" y2="92" stroke="#F9A825" stroke-width="2" marker-end="url(#arrow-yellow)"/>
+
+  <!-- 버킷 -->
+  <path d="M205 100 L220 230 L350 230 L365 100" fill="#FFFDE7" stroke="#333" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="250" cy="207" r="15" fill="#FBC02D" stroke="#F57F17" stroke-width="1.5"/>
+  <circle cx="285" cy="207" r="15" fill="#FBC02D" stroke="#F57F17" stroke-width="1.5"/>
+  <circle cx="320" cy="207" r="15" fill="#FBC02D" stroke="#F57F17" stroke-width="1.5"/>
+  <text x="285" y="256" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">버킷 크기 3</text>
+  <text x="285" y="276" text-anchor="middle" font-size="12" fill="#666">가득 차 있으면 새 토큰은 넘쳐서 버려짐</text>
+
+  <!-- 요청 -->
+  <rect x="24" y="142" width="120" height="42" rx="8" fill="#F5F5F5" stroke="#757575" stroke-width="1.5"/>
+  <text x="84" y="168" text-anchor="middle" font-size="14" fill="#333">요청 도착</text>
+  <line x1="144" y1="163" x2="206" y2="163" stroke="#555" stroke-width="2" marker-end="url(#arrow-gray)"/>
+
+  <!-- 통과 -->
+  <line x1="364" y1="134" x2="452" y2="118" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <rect x="456" y="92" width="320" height="52" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.5"/>
+  <text x="472" y="114" font-size="14" font-weight="bold" fill="#1B5E20">토큰이 있으면 1개를 꺼내 쓰고 통과</text>
+  <text x="472" y="134" font-size="12" fill="#2E7D32">요청은 기다리지 않고 바로 서버로 간다</text>
+
+  <!-- 거절 -->
+  <line x1="358" y1="190" x2="452" y2="212" stroke="#C62828" stroke-width="2" marker-end="url(#arrow-red)"/>
+  <rect x="456" y="188" width="320" height="52" rx="8" fill="#FFEBEE" stroke="#C62828" stroke-width="1.5"/>
+  <text x="472" y="210" font-size="14" font-weight="bold" fill="#B71C1C">토큰이 없으면 거절</text>
+  <text x="472" y="230" font-size="12" fill="#C62828">429 Too Many Requests를 돌려준다</text>
+
+  <text x="400" y="306" text-anchor="middle" font-size="13" fill="#333">쌓아 둔 토큰 수만큼은 한꺼번에 몰려온 요청도 바로 통과한다 → 버스트 허용</text>
+</svg>

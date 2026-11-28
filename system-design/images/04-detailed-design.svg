@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C62828"/></marker>
+    <marker id="arrow-pink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#AD1457"/></marker>
+  </defs>
+  <rect width="800" height="420" fill="#ffffff"/>
+
+  <!-- 규칙 준비: 디스크 → 작업 프로세스 → 규칙 캐시 -->
+  <rect x="24" y="30" width="170" height="54" rx="8" fill="#F5F5F5" stroke="#757575" stroke-width="1.5"/>
+  <text x="109" y="53" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">처리율 제한 규칙</text>
+  <text x="109" y="73" text-anchor="middle" font-size="12" fill="#666">디스크에 둔 설정 파일</text>
+  <line x1="194" y1="57" x2="226" y2="57" stroke="#555" stroke-width="2" marker-end="url(#arrow-gray)"/>
+
+  <rect x="230" y="30" width="150" height="54" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="1.5"/>
+  <text x="305" y="53" text-anchor="middle" font-size="14" font-weight="bold" fill="#E65100">작업 프로세스</text>
+  <text x="305" y="73" text-anchor="middle" font-size="12" fill="#EF6C00">규칙을 주기적으로 읽음</text>
+  <line x1="380" y1="57" x2="412" y2="57" stroke="#555" stroke-width="2" marker-end="url(#arrow-gray)"/>
+
+  <rect x="416" y="30" width="150" height="54" rx="8" fill="#F5F5F5" stroke="#757575" stroke-width="1.5"/>
+  <text x="491" y="53" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">규칙 캐시</text>
+  <text x="491" y="73" text-anchor="middle" font-size="12" fill="#666">메모리에 올린 규칙</text>
+
+  <!-- 캐시 → 미들웨어 -->
+  <line x1="470" y1="84" x2="470" y2="166" stroke="#555" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <text x="480" y="130" font-size="12" fill="#555">규칙 가져오기</text>
+
+  <!-- 클라이언트 -->
+  <rect x="24" y="170" width="120" height="70" rx="8" fill="#F5F5F5" stroke="#757575" stroke-width="1.5"/>
+  <text x="84" y="210" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">클라이언트</text>
+
+  <!-- 요청 → 미들웨어 -->
+  <line x1="144" y1="190" x2="296" y2="190" stroke="#555" stroke-width="2" marker-end="url(#arrow-gray)"/>
+  <text x="220" y="182" text-anchor="middle" font-size="12" fill="#555">요청</text>
+
+  <!-- 미들웨어 → 클라이언트 (429) -->
+  <line x1="300" y1="224" x2="148" y2="224" stroke="#C62828" stroke-width="2" marker-end="url(#arrow-red)"/>
+  <text x="222" y="244" text-anchor="middle" font-size="12" font-weight="bold" fill="#C62828">한도 초과 → 429</text>
+  <text x="222" y="260" text-anchor="middle" font-size="11" fill="#C62828">+ X-Ratelimit 헤더</text>
+
+  <!-- 미들웨어 -->
+  <rect x="300" y="170" width="210" height="70" rx="8" fill="#E3F2FD" stroke="#1565C0" stroke-width="2"/>
+  <text x="405" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#0D47A1">처리율 제한 미들웨어</text>
+  <text x="405" y="221" text-anchor="middle" font-size="12" fill="#1565C0">규칙과 카운터를 보고 판정</text>
+
+  <!-- 미들웨어 → API 서버 -->
+  <line x1="510" y1="198" x2="616" y2="198" stroke="#2E7D32" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <text x="563" y="189" text-anchor="middle" font-size="12" font-weight="bold" fill="#2E7D32">한도 안 → 통과</text>
+
+  <!-- API 서버 -->
+  <rect x="620" y="170" width="156" height="70" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.5"/>
+  <text x="698" y="200" text-anchor="middle" font-size="14" font-weight="bold" fill="#1B5E20">API 서버</text>
+  <text x="698" y="221" text-anchor="middle" font-size="12" fill="#2E7D32">비즈니스 로직</text>
+
+  <!-- 미들웨어 ↔ Redis -->
+  <line x1="405" y1="244" x2="405" y2="296" stroke="#AD1457" stroke-width="2" marker-start="url(#arrow-pink)" marker-end="url(#arrow-pink)"/>
+  <text x="415" y="275" font-size="12" fill="#AD1457">카운터 읽고 +1</text>
+
+  <!-- Redis -->
+  <rect x="320" y="300" width="170" height="54" rx="8" fill="#FCE4EC" stroke="#AD1457" stroke-width="1.5"/>
+  <text x="405" y="323" text-anchor="middle" font-size="14" font-weight="bold" fill="#880E4F">Redis</text>
+  <text x="405" y="343" text-anchor="middle" font-size="12" fill="#AD1457">키마다 카운터 (INCR · EXPIRE)</text>
+
+  <!-- 미들웨어 → 메시지 큐 (선택) -->
+  <path d="M510 230 H534 V327 H556" fill="none" stroke="#C62828" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow-red)"/>
+
+  <!-- 메시지 큐 -->
+  <rect x="560" y="300" width="216" height="54" rx="8" fill="#FFF3E0" stroke="#EF6C00" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="668" y="323" text-anchor="middle" font-size="14" font-weight="bold" fill="#E65100">메시지 큐 (선택)</text>
+  <text x="668" y="343" text-anchor="middle" font-size="12" fill="#EF6C00">거절한 요청을 버리지 않고 보관</text>
+
+  <!-- 메시지 큐 → API 서버 (나중에) -->
+  <line x1="740" y1="300" x2="740" y2="244" stroke="#555" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow-gray)"/>
+  <text x="732" y="276" text-anchor="end" font-size="12" fill="#555">나중에 처리</text>
+
+  <text x="400" y="398" text-anchor="middle" font-size="13" fill="#333">미들웨어는 요청마다 규칙(캐시)과 카운터(Redis)만 보고 판정한다 → 통과는 API 서버로, 초과는 429</text>
+</svg>

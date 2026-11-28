@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="800" height="300" fill="#ffffff"/>
+
+  <text x="20" y="28" font-size="14" font-weight="bold" fill="#333">45분 면접 시간 배분 (예: 8 + 12 + 20 + 5분, 칸 안은 책이 권하는 범위)</text>
+
+  <!-- 눈금 (x = 40 + 16 × 분) -->
+  <g font-size="11" fill="#757575" text-anchor="middle">
+    <text x="40" y="54">0분</text><text x="200" y="54">10분</text><text x="360" y="54">20분</text>
+    <text x="520" y="54">30분</text><text x="680" y="54">40분</text><text x="760" y="54">45분</text>
+  </g>
+
+  <!-- 막대: 단계 사이 2px 간격 -->
+  <rect x="40" y="62" width="127" height="50" fill="#BBDEFB"/>
+  <rect x="169" y="62" width="190" height="50" fill="#90CAF9"/>
+  <rect x="361" y="62" width="318" height="50" fill="#64B5F6"/>
+  <rect x="681" y="62" width="79" height="50" fill="#42A5F5"/>
+  <g text-anchor="middle" fill="#0D2A4A">
+    <text x="104" y="84" font-size="13" font-weight="bold">1단계</text><text x="104" y="102" font-size="11">3~10분</text>
+    <text x="264" y="84" font-size="13" font-weight="bold">2단계</text><text x="264" y="102" font-size="11">10~15분</text>
+    <text x="520" y="84" font-size="13" font-weight="bold">3단계</text><text x="520" y="102" font-size="11">10~25분</text>
+    <text x="720" y="84" font-size="13" font-weight="bold">4단계</text><text x="720" y="102" font-size="11">3~5분</text>
+  </g>
+
+  <!-- 연결선 -->
+  <g stroke="#BDBDBD" stroke-width="1.5">
+    <line x1="104" y1="112" x2="127" y2="148"/>
+    <line x1="264" y1="112" x2="309" y2="148"/>
+    <line x1="520" y1="112" x2="491" y2="148"/>
+    <line x1="720" y1="112" x2="673" y2="148"/>
+  </g>
+
+  <!-- 단계별 카드 -->
+  <g>
+    <rect x="40" y="150" width="174" height="136" rx="8" fill="#FAFAFA" stroke="#BDBDBD" stroke-width="1.5"/>
+    <path d="M40 158 A8 8 0 0 1 48 150 H206 A8 8 0 0 1 214 158 Z" fill="#BBDEFB"/>
+    <rect x="222" y="150" width="174" height="136" rx="8" fill="#FAFAFA" stroke="#BDBDBD" stroke-width="1.5"/>
+    <path d="M222 158 A8 8 0 0 1 230 150 H388 A8 8 0 0 1 396 158 Z" fill="#90CAF9"/>
+    <rect x="404" y="150" width="174" height="136" rx="8" fill="#FAFAFA" stroke="#BDBDBD" stroke-width="1.5"/>
+    <path d="M404 158 A8 8 0 0 1 412 150 H570 A8 8 0 0 1 578 158 Z" fill="#64B5F6"/>
+    <rect x="586" y="150" width="174" height="136" rx="8" fill="#FAFAFA" stroke="#BDBDBD" stroke-width="1.5"/>
+    <path d="M586 158 A8 8 0 0 1 594 150 H752 A8 8 0 0 1 760 158 Z" fill="#42A5F5"/>
+  </g>
+  <g font-size="13" font-weight="bold" fill="#333">
+    <text x="52" y="178">문제 이해·범위 확정</text>
+    <text x="234" y="178">개략 설계·동의 구하기</text>
+    <text x="416" y="178">상세 설계</text>
+    <text x="598" y="178">마무리</text>
+  </g>
+  <g font-size="12" fill="#555">
+    <text x="52" y="202">• 바로 답하지 않는다</text>
+    <text x="52" y="224">• 요구사항: 물어서 확정</text>
+    <text x="52" y="246">• 가정: 정하고 적어 둔다</text>
+    <text x="52" y="268">• 사용자 수·성장 묻기</text>
+    <text x="234" y="202">• 핵심 컴포넌트 그리기</text>
+    <text x="234" y="224">• 면접관을 팀원처럼</text>
+    <text x="234" y="246">• 규모 제약 맞는지 묻기</text>
+    <text x="416" y="202">• 합의한 우선순위부터</text>
+    <text x="416" y="224">• 세부에 빠지지 않기</text>
+    <text x="416" y="246">• 시간 관리가 핵심</text>
+    <text x="598" y="202">• 병목·개선점 짚기</text>
+    <text x="598" y="224">• 장애·운영 이슈</text>
+    <text x="598" y="246">• 규모가 10배라면?</text>
+    <text x="598" y="268">• 설계 요약</text>
+  </g>
+</svg>

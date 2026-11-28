@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 356" width="800" height="356" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="800" height="356" fill="#ffffff"/>
+
+  <!-- 범례 -->
+  <rect x="520" y="20" width="14" height="12" fill="#FFB74D" stroke="#EF6C00"/>
+  <text x="540" y="31" font-size="12" fill="#333">락 보유</text>
+  <rect x="600" y="20" width="14" height="12" fill="#EEEEEE" stroke="#9E9E9E" stroke-dasharray="3 2"/>
+  <text x="620" y="31" font-size="12" fill="#333">락 대기</text>
+  <rect x="680" y="20" width="14" height="12" fill="#BBDEFB" stroke="#1E88E5"/>
+  <text x="700" y="31" font-size="12" fill="#333">락 밖 작업</text>
+
+  <!-- ① 락 안에서 I/O (x = 120 + 4 × ms) -->
+  <text x="20" y="31" font-size="14" font-weight="bold" fill="#333">① 락 안에서 I/O(DB 호출 50ms)를 할 때</text>
+  <g font-size="12" fill="#333" text-anchor="end">
+    <text x="110" y="63">스레드 A</text>
+    <text x="110" y="93">스레드 B</text>
+    <text x="110" y="123">스레드 C</text>
+  </g>
+  <g stroke-width="1">
+    <rect x="120" y="48" width="200" height="20" fill="#FFB74D" stroke="#EF6C00"/>
+    <rect x="120" y="78" width="200" height="20" fill="#EEEEEE" stroke="#9E9E9E" stroke-dasharray="3 2"/>
+    <rect x="320" y="78" width="200" height="20" fill="#FFB74D" stroke="#EF6C00"/>
+    <rect x="120" y="108" width="400" height="20" fill="#EEEEEE" stroke="#9E9E9E" stroke-dasharray="3 2"/>
+    <rect x="520" y="108" width="200" height="20" fill="#FFB74D" stroke="#EF6C00"/>
+  </g>
+  <g font-size="11" text-anchor="middle">
+    <text x="220" y="62" fill="#333">락 잡고 I/O</text>
+    <text x="220" y="92" fill="#757575">기다림</text>
+    <text x="420" y="92" fill="#333">락 잡고 I/O</text>
+    <text x="320" y="122" fill="#757575">기다림</text>
+    <text x="620" y="122" fill="#333">락 잡고 I/O</text>
+  </g>
+  <line x1="720" y1="42" x2="720" y2="134" stroke="#C62828" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="726" y="96" font-size="12" font-weight="bold" fill="#C62828">끝: 150ms</text>
+  <line x1="120" y1="140" x2="760" y2="140" stroke="#BDBDBD" stroke-width="1"/>
+  <g font-size="11" fill="#757575" text-anchor="middle">
+    <text x="120" y="155">0ms</text><text x="320" y="155">50ms</text><text x="520" y="155">100ms</text><text x="720" y="155">150ms</text>
+  </g>
+
+  <!-- ② 락은 짧게 -->
+  <text x="20" y="192" font-size="14" font-weight="bold" fill="#333">② I/O는 락 밖에서, 락은 결과를 반영하는 순간만</text>
+  <g font-size="12" fill="#333" text-anchor="end">
+    <text x="110" y="221">스레드 A</text>
+    <text x="110" y="251">스레드 B</text>
+    <text x="110" y="281">스레드 C</text>
+  </g>
+  <g stroke-width="1">
+    <rect x="120" y="206" width="200" height="20" fill="#BBDEFB" stroke="#1E88E5"/>
+    <rect x="320" y="206" width="4" height="20" fill="#FFB74D" stroke="#EF6C00"/>
+    <rect x="120" y="236" width="200" height="20" fill="#BBDEFB" stroke="#1E88E5"/>
+    <rect x="324" y="236" width="4" height="20" fill="#FFB74D" stroke="#EF6C00"/>
+    <rect x="120" y="266" width="200" height="20" fill="#BBDEFB" stroke="#1E88E5"/>
+    <rect x="328" y="266" width="4" height="20" fill="#FFB74D" stroke="#EF6C00"/>
+  </g>
+  <g font-size="11" text-anchor="middle" fill="#333">
+    <text x="220" y="220">I/O (락 밖, 동시에)</text>
+    <text x="220" y="250">I/O (락 밖, 동시에)</text>
+    <text x="220" y="280">I/O (락 밖, 동시에)</text>
+  </g>
+  <text x="344" y="236" font-size="12" fill="#E65100">← 락은 아주 짧게 (주황 조각)</text>
+  <line x1="332" y1="200" x2="332" y2="292" stroke="#2E7D32" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="344" y="282" font-size="12" font-weight="bold" fill="#2E7D32">끝: 약 53ms</text>
+  <line x1="120" y1="298" x2="760" y2="298" stroke="#BDBDBD" stroke-width="1"/>
+  <g font-size="11" fill="#757575" text-anchor="middle">
+    <text x="120" y="313">0ms</text><text x="320" y="313">50ms</text><text x="520" y="313">100ms</text><text x="720" y="313">150ms</text>
+  </g>
+
+  <text x="400" y="342" text-anchor="middle" font-size="12" fill="#333">잠그고 푸는 동작(약 100ns)은 그림에 보이지도 않을 만큼 짧다 → 비싼 것은 기다림</text>
+</svg>

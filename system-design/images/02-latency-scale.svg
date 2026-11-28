@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" width="800" height="310" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="800" height="310" fill="#ffffff"/>
+
+  <text x="20" y="30" font-size="15" font-weight="bold" fill="#333">1ns를 1초로 늘렸을 때 걸리는 시간</text>
+  <text x="20" y="50" font-size="12" fill="#666">가로축은 로그 눈금: 오른쪽으로 갈수록 한 칸이 훨씬 긴 시간이다</text>
+
+  <!-- 눈금선 (x = 230 + (log10(초) - 1) × 65) -->
+  <g stroke="#EEEEEE" stroke-width="1">
+    <line x1="280.6" y1="62" x2="280.6" y2="252"/>
+    <line x1="396.2" y1="62" x2="396.2" y2="252"/>
+    <line x1="485.9" y1="62" x2="485.9" y2="252"/>
+    <line x1="581.9" y1="62" x2="581.9" y2="252"/>
+    <line x1="652.4" y1="62" x2="652.4" y2="252"/>
+    <line x1="717.4" y1="62" x2="717.4" y2="252"/>
+  </g>
+  <line x1="230" y1="62" x2="230" y2="252" stroke="#BDBDBD" stroke-width="1"/>
+  <g font-size="11" fill="#757575" text-anchor="middle">
+    <text x="280.6" y="270">1분</text>
+    <text x="396.2" y="270">1시간</text>
+    <text x="485.9" y="270">1일</text>
+    <text x="581.9" y="270">1개월</text>
+    <text x="652.4" y="270">1년</text>
+    <text x="717.4" y="270">10년</text>
+  </g>
+
+  <!-- 막대: 기준선 쪽은 각지고 값 쪽 끝만 둥글게 -->
+  <g fill="#1E88E5">
+    <path d="M230 73 H291 Q295 73 295 77 V91 Q295 95 291 95 H230 Z"/>
+    <path d="M230 123 H531.4 Q535.4 123 535.4 127 V141 Q535.4 145 531.4 145 H230 Z"/>
+    <path d="M230 173 H616 Q620 173 620 177 V191 Q620 195 616 195 H230 Z"/>
+    <path d="M230 223 H692.4 Q696.4 223 696.4 227 V241 Q696.4 245 692.4 245 H230 Z"/>
+  </g>
+
+  <!-- 항목 이름 -->
+  <g text-anchor="end">
+    <text x="218" y="83" font-size="13" fill="#333">메모리 참조</text>
+    <text x="218" y="99" font-size="11" fill="#757575">실제 100ns</text>
+    <text x="218" y="133" font-size="13" fill="#333">같은 데이터센터 안 왕복</text>
+    <text x="218" y="149" font-size="11" fill="#757575">실제 500µs</text>
+    <text x="218" y="183" font-size="13" fill="#333">디스크 탐색(seek)</text>
+    <text x="218" y="199" font-size="11" fill="#757575">실제 10ms</text>
+    <text x="218" y="233" font-size="13" fill="#333">대륙 간 왕복</text>
+    <text x="218" y="249" font-size="11" fill="#757575">실제 150ms</text>
+  </g>
+
+  <!-- 값 -->
+  <g font-size="13" font-weight="bold" fill="#333">
+    <text x="303" y="89">1분 40초</text>
+    <text x="543.4" y="139">약 6일</text>
+    <text x="628" y="189">약 4개월</text>
+    <text x="704.4" y="239">약 5년</text>
+  </g>
+
+  <text x="20" y="298" font-size="12" fill="#333">메모리 참조와 대륙 간 왕복은 약 150만 배 차이 → 막대 길이 차이보다 실제 차이가 훨씬 크다</text>
+</svg>

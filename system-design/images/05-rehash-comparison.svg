@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="800" height="300" fill="#ffffff"/>
+  <text x="400" y="34" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">키 100만 개, 서버 4대 → 5대로 늘릴 때 옮겨 가는 키</text>
+
+  <!-- 나머지 연산 -->
+  <text x="24" y="92" font-size="14" font-weight="bold" fill="#333">hash(key) % N</text>
+  <text x="24" y="112" font-size="12" fill="#666">% 4 → % 5</text>
+  <rect x="170" y="74" width="480" height="44" rx="4" fill="#FFEBEE" stroke="#C62828" stroke-width="1.5"/>
+  <rect x="170" y="74" width="384" height="44" rx="4" fill="#EF9A9A"/>
+  <text x="362" y="101" text-anchor="middle" font-size="14" font-weight="bold" fill="#B71C1C">약 80만 개 이동</text>
+  <text x="602" y="101" text-anchor="middle" font-size="12" fill="#C62828">20만 그대로</text>
+  <text x="664" y="101" font-size="13" fill="#B71C1C">80%</text>
+
+  <!-- 안정 해시 -->
+  <text x="24" y="182" font-size="14" font-weight="bold" fill="#333">안정 해시</text>
+  <text x="24" y="202" font-size="12" fill="#666">해시 링</text>
+  <rect x="170" y="164" width="480" height="44" rx="4" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.5"/>
+  <rect x="170" y="164" width="96" height="44" rx="4" fill="#A5D6A7"/>
+  <text x="218" y="191" text-anchor="middle" font-size="13" font-weight="bold" fill="#1B5E20">약 20만</text>
+  <text x="458" y="191" text-anchor="middle" font-size="13" fill="#2E7D32">약 80만 개는 그대로</text>
+  <text x="664" y="191" font-size="13" fill="#1B5E20">20% = k/n</text>
+
+  <text x="400" y="252" text-anchor="middle" font-size="13" fill="#333">나머지 연산은 N이 바뀌면 거의 모든 키의 서버가 바뀐다</text>
+  <text x="400" y="274" text-anchor="middle" font-size="13" fill="#333">안정 해시는 새 서버 한 대의 몫(k/n)만 옮긴다</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="800" height="440" fill="#ffffff"/>
+  <line x1="400" y1="24" x2="400" y2="376" stroke="#E0E0E0" stroke-width="1.5"/>
+
+  <!-- 왼쪽: 서버당 위치 1개 -->
+  <text x="200" y="40" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">서버당 위치 1개</text>
+  <path d="M298.5 182.6 A100 100 0 1 1 234.2 106" fill="none" stroke="#1565C0" stroke-width="10" opacity="0.5"/>
+  <path d="M234.2 106 A100 100 0 0 1 298.5 182.6" fill="none" stroke="#EF6C00" stroke-width="10" opacity="0.6"/>
+  <circle cx="234.2" cy="106" r="8" fill="#1565C0"/>
+  <circle cx="298.5" cy="182.6" r="8" fill="#EF6C00"/>
+  <text x="246" y="82" font-size="14" font-weight="bold" fill="#0D47A1">s0</text>
+  <text x="318" y="180" font-size="14" font-weight="bold" fill="#E65100">s1</text>
+  <text x="200" y="350" text-anchor="middle" font-size="14" fill="#333"><tspan fill="#0D47A1" font-weight="bold">s0 83%</tspan> · <tspan fill="#E65100" font-weight="bold">s1 17%</tspan></text>
+  <text x="200" y="372" text-anchor="middle" font-size="12" fill="#666">서버 위치가 우연히 가까우면 구간이 크게 어긋난다</text>
+
+  <!-- 오른쪽: 서버당 가상 노드 3개 -->
+  <text x="600" y="40" text-anchor="middle" font-size="16" font-weight="bold" fill="#333">서버당 가상 노드 3개</text>
+  <path d="M617.4 101.5 A100 100 0 0 1 694 165.8" fill="none" stroke="#EF6C00" stroke-width="10" opacity="0.6"/>
+  <path d="M694 165.8 A100 100 0 0 1 676.6 264.3" fill="none" stroke="#1565C0" stroke-width="10" opacity="0.5"/>
+  <path d="M676.6 264.3 A100 100 0 0 1 582.6 298.5" fill="none" stroke="#EF6C00" stroke-width="10" opacity="0.6"/>
+  <path d="M582.6 298.5 A100 100 0 0 1 506 234.2" fill="none" stroke="#1565C0" stroke-width="10" opacity="0.5"/>
+  <path d="M506 234.2 A100 100 0 0 1 523.4 135.7" fill="none" stroke="#EF6C00" stroke-width="10" opacity="0.6"/>
+  <path d="M523.4 135.7 A100 100 0 0 1 617.4 101.5" fill="none" stroke="#1565C0" stroke-width="10" opacity="0.5"/>
+  <circle cx="617.4" cy="101.5" r="8" fill="#1565C0"/>
+  <circle cx="694" cy="165.8" r="8" fill="#EF6C00"/>
+  <circle cx="676.6" cy="264.3" r="8" fill="#1565C0"/>
+  <circle cx="582.6" cy="298.5" r="8" fill="#EF6C00"/>
+  <circle cx="506" cy="234.2" r="8" fill="#1565C0"/>
+  <circle cx="523.4" cy="135.7" r="8" fill="#EF6C00"/>
+  <text x="624" y="80" font-size="13" font-weight="bold" fill="#0D47A1">s0_0</text>
+  <text x="714" y="160" font-size="13" font-weight="bold" fill="#E65100">s1_0</text>
+  <text x="696" y="290" font-size="13" font-weight="bold" fill="#0D47A1">s0_1</text>
+  <text x="570" y="318" text-anchor="end" font-size="13" font-weight="bold" fill="#E65100">s1_1</text>
+  <text x="488" y="250" text-anchor="end" font-size="13" font-weight="bold" fill="#0D47A1">s0_2</text>
+  <text x="508" y="124" text-anchor="end" font-size="13" font-weight="bold" fill="#E65100">s1_2</text>
+  <text x="600" y="350" text-anchor="middle" font-size="14" fill="#333"><tspan fill="#0D47A1" font-weight="bold">s0 50%</tspan> · <tspan fill="#E65100" font-weight="bold">s1 50%</tspan></text>
+
+  <text x="400" y="404" text-anchor="middle" font-size="13" fill="#333">작은 구간을 여러 개 맡으면 합이 평균에 가까워진다</text>
+  <text x="400" y="424" text-anchor="middle" font-size="12" fill="#666">가상 노드 100~200개면 표준 편차가 평균의 5~10% (책 기준) · 링의 색은 그 구간을 맡은 서버</text>
+</svg>

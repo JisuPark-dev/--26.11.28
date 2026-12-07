@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+    <marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D32"/></marker>
+    <marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1565C0"/></marker>
+  </defs>
+  <rect width="800" height="360" fill="#ffffff"/>
+
+  <rect x="24" y="150" width="120" height="56" rx="8" fill="#F5F5F5" stroke="#757575" stroke-width="1.5"/>
+  <text x="84" y="174" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">D1</text>
+  <text x="84" y="194" text-anchor="middle" font-size="12" fill="#555">[Sx,1]</text>
+  <rect x="200" y="150" width="120" height="56" rx="8" fill="#F5F5F5" stroke="#757575" stroke-width="1.5"/>
+  <text x="260" y="174" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">D2</text>
+  <text x="260" y="194" text-anchor="middle" font-size="12" fill="#555">[Sx,2]</text>
+  <rect x="400" y="54" width="150" height="56" rx="8" fill="#FFEBEE" stroke="#C62828" stroke-width="1.5"/>
+  <text x="475" y="78" text-anchor="middle" font-size="14" font-weight="bold" fill="#B71C1C">D3</text>
+  <text x="475" y="98" text-anchor="middle" font-size="12" fill="#555">[Sx,2] [Sy,1]</text>
+  <rect x="400" y="246" width="150" height="56" rx="8" fill="#FFEBEE" stroke="#C62828" stroke-width="1.5"/>
+  <text x="475" y="270" text-anchor="middle" font-size="14" font-weight="bold" fill="#B71C1C">D4</text>
+  <text x="475" y="290" text-anchor="middle" font-size="12" fill="#555">[Sx,2] [Sz,1]</text>
+  <rect x="620" y="150" width="156" height="56" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.5"/>
+  <text x="698" y="174" text-anchor="middle" font-size="14" font-weight="bold" fill="#1B5E20">D5</text>
+  <text x="698" y="194" text-anchor="middle" font-size="12" fill="#555">[Sx,3] [Sy,1] [Sz,1]</text>
+
+  <line x1="144" y1="178" x2="198" y2="178" stroke="#555" stroke-width="2" marker-end="url(#ag)"/>
+  <text x="171" y="168" text-anchor="middle" font-size="12" fill="#555">Sx</text>
+  <line x1="320" y1="166" x2="398" y2="96" stroke="#555" stroke-width="2" marker-end="url(#ag)"/>
+  <text x="326" y="102" font-size="12" fill="#555">Sy가 씀</text>
+  <line x1="320" y1="190" x2="398" y2="260" stroke="#555" stroke-width="2" marker-end="url(#ag)"/>
+  <text x="326" y="268" font-size="12" fill="#555">Sz가 씀</text>
+  <line x1="550" y1="92" x2="618" y2="164" stroke="#2E7D32" stroke-width="2" marker-end="url(#agreen)"/>
+  <line x1="550" y1="264" x2="618" y2="192" stroke="#2E7D32" stroke-width="2" marker-end="url(#agreen)"/>
+  <text x="698" y="132" text-anchor="middle" font-size="12" fill="#1B5E20">클라이언트가 합쳐</text>
+  <text x="698" y="230" text-anchor="middle" font-size="12" fill="#1B5E20">Sx가 다시 씀</text>
+
+  <line x1="475" y1="112" x2="475" y2="244" stroke="#C62828" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="486" y="174" font-size="13" font-weight="bold" fill="#B71C1C">충돌</text>
+  <text x="486" y="192" font-size="12" fill="#C62828">(형제)</text>
+
+  <text x="400" y="330" text-anchor="middle" font-size="13" fill="#333">D2 (2,0,0) ≤ D3 (2,1,0) → D2는 조상, 버려도 된다 · D3 (2,1,0) vs D4 (2,0,1) → 칸마다 엇갈림 = 충돌</text>
+  <text x="400" y="350" text-anchor="middle" font-size="12" fill="#666">칸 순서는 (Sx, Sy, Sz), 없는 칸은 0</text>
+</svg>

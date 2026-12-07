@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 340" width="800" height="340" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="800" height="340" fill="#ffffff"/>
+  <line x1="180" y1="110" x2="300" y2="110" stroke="#2E7D32" stroke-width="3"/>
+  <line x1="360" y1="110" x2="590" y2="110" stroke="#C62828" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="475" y1="62" x2="475" y2="170" stroke="#C62828" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="466" y1="101" x2="484" y2="119" stroke="#C62828" stroke-width="3"/>
+  <line x1="484" y1="101" x2="466" y2="119" stroke="#C62828" stroke-width="3"/>
+  <text x="475" y="50" text-anchor="middle" font-size="14" font-weight="bold" fill="#B71C1C">네트워크 파티션</text>
+  <circle cx="150" cy="110" r="30" fill="#E3F2FD" stroke="#1565C0" stroke-width="2"/>
+  <circle cx="330" cy="110" r="30" fill="#E3F2FD" stroke="#1565C0" stroke-width="2"/>
+  <circle cx="620" cy="110" r="30" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="2"/>
+  <text x="150" y="115" text-anchor="middle" font-size="15" font-weight="bold" fill="#0D47A1">n1</text>
+  <text x="330" y="115" text-anchor="middle" font-size="15" font-weight="bold" fill="#0D47A1">n2</text>
+  <text x="620" y="115" text-anchor="middle" font-size="15" font-weight="bold" fill="#616161">n3</text>
+  <text x="240" y="166" text-anchor="middle" font-size="12" fill="#555">서로 통신 가능 (과반 2대)</text>
+  <text x="620" y="166" text-anchor="middle" font-size="12" fill="#555">혼자 고립 (소수 1대)</text>
+
+  <rect x="24" y="196" width="240" height="116" rx="8" fill="#FFEBEE" stroke="#C62828" stroke-width="1.5"/>
+  <text x="40" y="222" font-size="14" font-weight="bold" fill="#B71C1C">CP (책 예시)</text>
+  <text x="40" y="246" font-size="12" fill="#333">n1·n2도 쓰기를 멈추고 오류</text>
+  <text x="40" y="266" font-size="12" fill="#333">세 노드가 같다고 보장 못 하니까</text>
+  <text x="40" y="296" font-size="13" font-weight="bold" fill="#B71C1C">틀릴 바엔 멈춘다</text>
+
+  <rect x="280" y="196" width="240" height="116" rx="8" fill="#E8F5E9" stroke="#2E7D32" stroke-width="1.5"/>
+  <text x="296" y="222" font-size="14" font-weight="bold" fill="#1B5E20">AP</text>
+  <text x="296" y="246" font-size="12" fill="#333">모두 계속 읽기·쓰기를 받음</text>
+  <text x="296" y="266" font-size="12" fill="#333">n3는 낡은 값을 줄 수 있음 → 복구 후 동기화</text>
+  <text x="296" y="296" font-size="13" font-weight="bold" fill="#1B5E20">멈출 바엔 낡은 걸 준다</text>
+
+  <rect x="536" y="196" width="240" height="116" rx="8" fill="#F5F5F5" stroke="#757575" stroke-width="1.5"/>
+  <text x="552" y="222" font-size="14" font-weight="bold" fill="#333">실무 CP (Raft · etcd)</text>
+  <text x="552" y="246" font-size="12" fill="#333">과반인 n1·n2는 계속 쓰기</text>
+  <text x="552" y="266" font-size="12" fill="#333">소수인 n3만 거부</text>
+  <text x="552" y="296" font-size="13" font-weight="bold" fill="#333">그래서 노드를 홀수 대로</text>
+</svg>

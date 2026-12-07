@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif">
+  <rect width="800" height="360" fill="#ffffff"/>
+  <line x1="400" y1="24" x2="400" y2="276" stroke="#E0E0E0" stroke-width="1.5"/>
+  <text x="200" y="36" text-anchor="middle" font-size="15" font-weight="bold" fill="#333">서버 A의 머클 트리</text>
+  <line x1="200" y1="86" x2="110" y2="132" stroke="#9E9E9E" stroke-width="1.5"/>
+  <line x1="200" y1="86" x2="290" y2="132" stroke="#C62828" stroke-width="2.5"/>
+  <line x1="110" y1="166" x2="65" y2="212" stroke="#BDBDBD" stroke-width="1.5"/>
+  <line x1="110" y1="166" x2="155" y2="212" stroke="#BDBDBD" stroke-width="1.5"/>
+  <line x1="290" y1="166" x2="245" y2="212" stroke="#C62828" stroke-width="2.5"/>
+  <line x1="290" y1="166" x2="335" y2="212" stroke="#9E9E9E" stroke-width="1.5"/>
+  <rect x="162" y="52" width="76" height="34" rx="6" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+  <text x="200" y="74" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#B71C1C">3a</text>
+  <rect x="72" y="132" width="76" height="34" rx="6" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1.5"/>
+  <text x="110" y="154" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#616161">6c</text>
+  <rect x="252" y="132" width="76" height="34" rx="6" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+  <text x="290" y="154" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#B71C1C">9f</text>
+  <rect x="32" y="212" width="66" height="34" rx="6" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1.5"/>
+  <text x="65" y="234" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#9E9E9E">a1</text>
+  <rect x="122" y="212" width="66" height="34" rx="6" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1.5"/>
+  <text x="155" y="234" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#9E9E9E">b2</text>
+  <rect x="212" y="212" width="66" height="34" rx="6" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+  <text x="245" y="234" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#B71C1C">c3</text>
+  <rect x="302" y="212" width="66" height="34" rx="6" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1.5"/>
+  <text x="335" y="234" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#616161">d4</text>
+  <text x="65" y="264" text-anchor="middle" font-size="11" fill="#757575">버킷 1</text>
+  <text x="155" y="264" text-anchor="middle" font-size="11" fill="#757575">버킷 2</text>
+  <text x="245" y="264" text-anchor="middle" font-size="11" font-weight="bold" fill="#B71C1C">버킷 3</text>
+  <text x="335" y="264" text-anchor="middle" font-size="11" fill="#757575">버킷 4</text>
+  <text x="600" y="36" text-anchor="middle" font-size="15" font-weight="bold" fill="#333">서버 B의 머클 트리</text>
+  <line x1="600" y1="86" x2="510" y2="132" stroke="#9E9E9E" stroke-width="1.5"/>
+  <line x1="600" y1="86" x2="690" y2="132" stroke="#C62828" stroke-width="2.5"/>
+  <line x1="510" y1="166" x2="465" y2="212" stroke="#BDBDBD" stroke-width="1.5"/>
+  <line x1="510" y1="166" x2="555" y2="212" stroke="#BDBDBD" stroke-width="1.5"/>
+  <line x1="690" y1="166" x2="645" y2="212" stroke="#C62828" stroke-width="2.5"/>
+  <line x1="690" y1="166" x2="735" y2="212" stroke="#9E9E9E" stroke-width="1.5"/>
+  <rect x="562" y="52" width="76" height="34" rx="6" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+  <text x="600" y="74" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#B71C1C">81</text>
+  <rect x="472" y="132" width="76" height="34" rx="6" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1.5"/>
+  <text x="510" y="154" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#616161">6c</text>
+  <rect x="652" y="132" width="76" height="34" rx="6" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+  <text x="690" y="154" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#B71C1C">e1</text>
+  <rect x="432" y="212" width="66" height="34" rx="6" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1.5"/>
+  <text x="465" y="234" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#9E9E9E">a1</text>
+  <rect x="522" y="212" width="66" height="34" rx="6" fill="#FAFAFA" stroke="#E0E0E0" stroke-width="1.5"/>
+  <text x="555" y="234" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#9E9E9E">b2</text>
+  <rect x="612" y="212" width="66" height="34" rx="6" fill="#FFEBEE" stroke="#C62828" stroke-width="2"/>
+  <text x="645" y="234" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#B71C1C">c7</text>
+  <rect x="702" y="212" width="66" height="34" rx="6" fill="#F5F5F5" stroke="#9E9E9E" stroke-width="1.5"/>
+  <text x="735" y="234" text-anchor="middle" font-size="13" font-family="Menlo, monospace" fill="#616161">d4</text>
+  <text x="465" y="264" text-anchor="middle" font-size="11" fill="#757575">버킷 1</text>
+  <text x="555" y="264" text-anchor="middle" font-size="11" fill="#757575">버킷 2</text>
+  <text x="645" y="264" text-anchor="middle" font-size="11" font-weight="bold" fill="#B71C1C">버킷 3</text>
+  <text x="735" y="264" text-anchor="middle" font-size="11" fill="#757575">버킷 4</text>
+  <text x="400" y="304" text-anchor="middle" font-size="13" fill="#333">① 루트가 다르다 → ② 왼쪽 자식은 같으니 아래 버킷 1·2는 통째로 건너뛴다, 오른쪽만 내려간다</text>
+  <text x="400" y="326" text-anchor="middle" font-size="13" fill="#333">③ 버킷 3만 해시가 다르다 → 버킷 3의 키만 주고받는다</text>
+  <text x="400" y="348" text-anchor="middle" font-size="12" fill="#666">버킷 해시 → 위로 합쳐 루트 해시 · 동기화 비용은 데이터 총량이 아니라 차이에 비례</text>
+</svg>
